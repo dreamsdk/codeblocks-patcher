@@ -136,6 +136,9 @@
     </Linking>
     <Other>
       <CustomOptions Value="-dDEBUG -dGUI"/>
+      <ExecuteBefore>
+        <Command Value="..\..\..\..\common\src\sys\embedded\dbglog\build-client.cmd &quot;$(LazarusDir)&quot;"/>
+      </ExecuteBefore>
     </Other>
   </CompilerOptions>
   <Debugging>
